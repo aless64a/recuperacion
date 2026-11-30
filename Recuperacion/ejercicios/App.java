@@ -45,19 +45,19 @@ public class App {
         sc.close();
     }
 
-    // ===== Opción 1: Matematicas =====
+    
     public static void menuMatematicas(Scanner sc) {
         System.out.println("\n== Matematicas ==");
 
         double decimal = pedirDecimal(sc, "Escribe un número decimal para redondear: ");
         System.out.println("Redondeado: " + Matematicas.redondear(decimal));
 
-        // El factorial de 21 ya no cabe en un long, por eso el límite es 20.
+
         int n = pedirEntero(sc, "Escribe un entero de 0 a 20 para su factorial: ", 0, 20);
         System.out.println(n + "! = " + Matematicas.factorial(n));
     }
 
-    // ===== Opción 2: Texto =====
+    
     public static void menuTexto(Scanner sc) {
         System.out.println("\n== Texto ==");
 
@@ -71,7 +71,7 @@ public class App {
         System.out.println("Cantidad de palabras: " + Texto.contarPalabras(texto));
     }
 
-    // ===== Opción 3: Estadistica =====
+  
     public static void menuEstadistica(Scanner sc) {
         System.out.println("\n== Estadistica ==");
 
@@ -89,7 +89,7 @@ public class App {
         }
     }
 
-    // ===== Opción 4: Fechas =====
+    
     public static void menuFechas(Scanner sc) {
         System.out.println("\n== Fechas ==");
 
@@ -104,7 +104,7 @@ public class App {
         System.out.println("El mes de la fecha original es: " + Fechas.nombreMes(fecha));
     }
 
-    // ===== Métodos para pedir datos y validarlos =====
+
 
     public static int pedirEntero(Scanner sc, String mensaje, int min, int max) {
         int valor;
